@@ -1,1 +1,1 @@
-Welcome to Progect [global-values](https://github.com/79652749025/global-values)
+Welcome to Progect global-values !
